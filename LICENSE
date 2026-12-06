@@ -1,0 +1,9 @@
+Attribution and License Notice
+
+This skill package is distributed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+- Reference descriptors (`scripts/reference.npz`) are derived from the 11 reference clips in UJAnnChor:
+  https://github.com/dvanderhaar/UJAnnChor (CC BY-NC-SA 4.0).
+- Pose estimation uses Google MediaPipe Pose Landmarker Heavy (`models/pose_landmarker_heavy.task`):
+  https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker (Apache 2.0).
