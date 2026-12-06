@@ -2,6 +2,12 @@
 
 A standalone Claude Code skill for analyzing ballet movements in local videos or YouTube links using MediaPipe Pose Landmarker Heavy and UJAnnChor reference descriptors (`12 Hz`, 11 ballet movement classes).
 
+## ChatGPT 설치
+
+[ChatGPT용 발레 스킬 ZIP 다운로드](https://github.com/Sonny20230603/annchor-ballet-skill/raw/refs/heads/main/annchor-ballet-chatgpt.zip)
+
+ZIP을 그대로 ChatGPT의 **플러그인 → 스킬 → 추가 → 컴퓨터에서 업로드**에서 선택하세요. 스킬 업로드를 지원하는 계정과 작업공간이 필요합니다. 설치 후 발레 영상을 첨부하고 “동작 후보와 33개 랜드마크를 CSV로 내보내 줘”라고 요청하세요. 이 버전은 한 명을 대상으로 하며, 영상 처리를 위해 실행 환경에 MediaPipe와 OpenCV가 필요합니다.
+
 ## Installation (Claude Code)
 
 Clone directly into your global Claude Code skills directory:
