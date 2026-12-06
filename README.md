@@ -31,6 +31,8 @@ python scripts/analyze_ballet.py path/to/video.mp4 --format json --out timeline.
 python scripts/analyze_ballet.py --classes
 ```
 
+CSV exports contain one row per analyzed sample, with segment times, movement candidate, sample time, and normalized x/y coordinates and visibility for all 33 pose landmarks. Undetected poses leave the landmark columns blank.
+
 ## Supported Classes
 
 `Extension derrière`, `Courus`, `Échappés`, `Cabriole devant`, `Grand jeté`, `Pirouette`, `Sissonne fermée`, `Extension seconde`, `Tour en l’air`, `Cabriole derrière`, `Waltz step / Balancé`.
